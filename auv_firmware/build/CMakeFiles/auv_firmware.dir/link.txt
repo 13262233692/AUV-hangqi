@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/auv_firmware.dir/src/main.cpp.o CMakeFiles/auv_firmware.dir/src/nmea_parser.cpp.o CMakeFiles/auv_firmware.dir/src/udp_receiver.cpp.o CMakeFiles/auv_firmware.dir/src/auv_firmware.cpp.o -o auv_firmware  -framework CoreFoundation -framework Security

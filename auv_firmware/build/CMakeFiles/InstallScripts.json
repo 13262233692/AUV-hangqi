@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/eden/solo-project/AUV-hangqi/auv_firmware/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

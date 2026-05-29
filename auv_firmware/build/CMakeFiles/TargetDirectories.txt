@@ -1,0 +1,3 @@
+/Users/eden/solo-project/AUV-hangqi/auv_firmware/build/CMakeFiles/auv_firmware.dir
+/Users/eden/solo-project/AUV-hangqi/auv_firmware/build/CMakeFiles/edit_cache.dir
+/Users/eden/solo-project/AUV-hangqi/auv_firmware/build/CMakeFiles/rebuild_cache.dir
